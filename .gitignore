@@ -1,0 +1,8 @@
+*.pdf
+*.csv
+*.json
+*.zip
+*.parquet
+*.log
+.DS_Store
+Thumbs.db
