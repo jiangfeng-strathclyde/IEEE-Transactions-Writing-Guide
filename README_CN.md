@@ -8,7 +8,11 @@
   <em>一套基于 <b>12,716 篇合法开放获取全文</b> 与 <b>112 本在刊 Crossref 无偏基线</b> 实证提炼的 <b>IEEE Transactions 全系列 116 刊写作百科</b>——涵盖选刊路由、科学问题构建、结构对标、真刊矢量配色与投稿前自检清单。</em>
 </p>
 
-> 本仓库为 [**Athena**](https://github.com/jiangfeng-strathclyde/Athena) 的姊妹开源写作指南库，**仅包含纯 Markdown 原创指南**——不含任何受版权保护的 PDF 原文、不含论文大段原文摘录、不含冗余二进制大文件。
+> 本仓库为 [**Athena**](https://github.com/jiangfeng-strathclyde/Athena) 的姊妹开源写作指南库，**仅包含纯 Markdown 原创指南与总览信息图**——不含任何受版权保护的 PDF 原文、不含论文大段原文摘录、不含冗余二进制大文件。
+
+<p align="center">
+  <img src="./assets/ieee_trans_empirical_overview_zh.png" alt="IEEE Transactions 全系列 112 本在刊写作基因实证全景（12,716 篇真刊全文）" width="100%">
+</p>
 
 ---
 

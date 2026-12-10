@@ -8,7 +8,11 @@
   <em>Empirical, data-driven writing playbooks, scientific problem formulation guides, vector color palettes, and pre-submission checklists covering <b>all 116 IEEE Transactions</b> — distilled from <b>12,716 legal open-access full-text papers</b> and <b>112 unbiased Crossref baselines</b>.</em>
 </p>
 
-> Companion academic writing guide to [**Athena**](https://github.com/jiangfeng-strathclyde/Athena). This repository contains **pure Markdown guides only** — zero copyrighted PDFs, zero raw paper abstracts, zero bloated binaries.
+> Companion academic writing guide to [**Athena**](https://github.com/jiangfeng-strathclyde/Athena). This repository contains **pure Markdown guides & visual infographics** — zero copyrighted PDFs, zero raw paper abstracts, zero bloated binaries.
+
+<p align="center">
+  <img src="./assets/ieee_trans_empirical_overview.png" alt="Empirical DNA of 112 Active IEEE Transactions (12,716 Papers)" width="100%">
+</p>
 
 ---
 
